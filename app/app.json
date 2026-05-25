@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "CrewClock",
+    "slug": "crewclock",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "crewclock",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mizucontracting.crewclock"
+    },
+    "android": {
+      "package": "com.mizucontracting.crewclock"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
